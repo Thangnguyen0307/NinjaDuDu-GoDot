@@ -1,0 +1,13 @@
+# Godot
+.import/
+.export/
+.cache/
+.godot/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode / Rider / Editor configs (tuỳ)
+.vscode/
+.idea/
